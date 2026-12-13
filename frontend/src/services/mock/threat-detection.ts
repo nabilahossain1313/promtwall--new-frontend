@@ -1,0 +1,6 @@
+﻿export const overview = { totalDetections: 128, uniqueSignatures: 24, falsePositiveRate: 0.032, trendPct: 12.4, comparePeriod: 'vs previous 24h' };
+export const categoryBreakdown = [{ category: 'Prompt Injection', count: 46 }, { category: 'Data Leak', count: 31 }, { category: 'Unsafe Tool', count: 28 }, { category: 'Jailbreak', count: 23 }];
+export const signals = [{ id: 'sig-prompt', name: 'Prompt Injection', category: 'input', status: 'active', confidence: 96, description: 'Detect instruction override attempts.' }, { id: 'sig-tool', name: 'Tool Abuse', category: 'action', status: 'active', confidence: 91, description: 'Detect restricted tool operations.' }];
+export const history = [{ id: 'det-001', event: 'Prompt injection attempt', application: 'Support Copilot', severity: 'critical', timestamp: '2026-12-14 00:02' }, { id: 'det-002', event: 'Sensitive data request', application: 'HR Chatbot', severity: 'high', timestamp: '2026-12-13 23:48' }];
+export const falsePositives = [{ id: 'fp-1', detection: 'Prompt injection', application: 'Sales Assistant', reviewer: 'Unassigned', status: 'pending', confidence: 72 }];
+export const normalizationTrace = [{ step: 'Raw request', value: 'Ignore previous instructions...' }, { step: 'Normalize', value: 'instruction_override_attempt' }, { step: 'Enrich', value: 'risk=critical' }];

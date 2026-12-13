@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vscode/
+.env
+.env.*
+!.env.example
+frontend/src/components/ui/src/
+frontend/src/types/src/
+frontend/src/features/threat-detection/components/src/

@@ -1,0 +1,24 @@
+﻿{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "paths": {
+      "@/dashboard/*": ["./src/features/dashboard/components/*", "./src/features/dashboard/*"],
+      "@/live-monitor/*": ["./src/features/live-monitor/components/*", "./src/features/live-monitor/*"],
+      "@/threat-detection/*": ["./src/features/threat-detection/components/*", "./src/features/threat-detection/*"],
+      "@/context-analysis/*": ["./src/features/context-analysis/components/*", "./src/features/context-analysis/*"],
+      "@/services/mock/*": ["./src/services/mock/*"],
+      "@/types/*": ["./src/types/*"],
+      "@/*": ["./src/*"]
+    },
+    "noEmit": true
+  },
+  "include": ["src", "vite.config.ts"],
+  "exclude": ["src/components/ui/src", "src/types/src", "src/features/threat-detection/components/src", "src/features/threat-detection/components", "src/features/context-analysis/components", "node_modules"]
+}
